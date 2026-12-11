@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>loginWindow</class>
+ <widget class="QWidget" name="loginWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>482</width>
+    <height>563</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>1620 National Bank - Login</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget#loginWindow {
+    background-color: qlineargradient(
+        spread:pad,
+        x1:0, y1:0,
+        x2:1, y2:1,
+        stop:0 #0B1930,
+        stop:0.5 #142F50,
+        stop:1 #1B4770
+    );
+}</string>
+  </property>
+  <widget class="QLabel" name="bankNameLabel">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>55</y>
+     <width>440</width>
+     <height>35</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: #A9D6FF;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    background: transparent;
+}</string>
+   </property>
+   <property name="text">
+    <string>1620 NATIONAL BANK</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="welcomeLabel">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>115</y>
+     <width>440</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    background: transparent;
+}</string>
+   </property>
+   <property name="text">
+    <string>Welcome Back</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="usernameLabel">
+   <property name="geometry">
+    <rect>
+     <x>65</x>
+     <y>215</y>
+     <width>390</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: #DCE8F5;
+    font-size: 14px;
+    font-weight: bold;
+    background: transparent;
+}</string>
+   </property>
+   <property name="text">
+    <string>Username</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="usernameLineEdit">
+   <property name="geometry">
+    <rect>
+     <x>65</x>
+     <y>245</y>
+     <width>390</width>
+     <height>42</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLineEdit {
+    background-color: #FFFFFF;
+    color: #142F50;
+    border: 2px solid #D7E4F1;
+    border-radius: 12px;
+    padding-left: 15px;
+    padding-right: 15px;
+    font-size: 15px;
+    selection-background-color: #2878B8;
+}
+
+QLineEdit:focus {
+    border: 2px solid #62B5F5;
+    background-color: #F8FBFF;
+}</string>
+   </property>
+   <property name="placeholderText">
+    <string>Enter your username</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="passwordLabel">
+   <property name="geometry">
+    <rect>
+     <x>65</x>
+     <y>310</y>
+     <width>390</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: #DCE8F5;
+    font-size: 14px;
+    font-weight: bold;
+    background: transparent;
+}</string>
+   </property>
+   <property name="text">
+    <string>Password</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="passwordLineEdit">
+   <property name="geometry">
+    <rect>
+     <x>65</x>
+     <y>340</y>
+     <width>390</width>
+     <height>42</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLineEdit {
+    background-color: #FFFFFF;
+    color: #142F50;
+    border: 2px solid #D7E4F1;
+    border-radius: 12px;
+    padding-left: 15px;
+    padding-right: 15px;
+    font-size: 15px;
+    selection-background-color: #2878B8;
+}
+
+QLineEdit:focus {
+    border: 2px solid #62B5F5;
+    background-color: #F8FBFF;
+}</string>
+   </property>
+   <property name="echoMode">
+    <enum>QLineEdit::Password</enum>
+   </property>
+   <property name="placeholderText">
+    <string>Enter your password</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="loginButton">
+   <property name="geometry">
+    <rect>
+     <x>65</x>
+     <y>415</y>
+     <width>390</width>
+     <height>48</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #2385D1;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #369BE8;
+}
+
+QPushButton:pressed {
+    background-color: #1766A5;
+}</string>
+   </property>
+   <property name="text">
+    <string>Sign In</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="registerPromptLabel">
+   <property name="geometry">
+    <rect>
+     <x>95</x>
+     <y>535</y>
+     <width>190</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: #C5D5E6;
+    font-size: 12px;
+    background: transparent;
+}</string>
+   </property>
+   <property name="text">
+    <string>Don't have an account?</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="registerButton">
+   <property name="geometry">
+    <rect>
+     <x>280</x>
+     <y>530</y>
+     <width>145</width>
+     <height>35</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: transparent;
+    color: #70C1FF;
+    border: none;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: left;
+    padding: 0px;
+}
+
+QPushButton:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}</string>
+   </property>
+   <property name="text">
+    <string>Create Account</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
